@@ -67,7 +67,7 @@ as needed, keeping the intent of the reference.
   the bottom line. No eyebrow and no arrow: a link is the whole section (the
   cursor's "View case study" pill says it); a case study still to come
   (`.soon`: Ask Me Agent, Business Reporting Agent, Stamp) is not a link and has
-  only a "Coming soon" chip above its headline. Headlines are the case
+  only a "Coming soon" chip above its headline (white, `--text`, with dark text). Headlines are the case
   study's outcome, except the agents', which are their names as given: "Ask Me
   Agent." and "Business Reporting Agent". In the other two thirds the device:
   the supplied frames (WebP in `assets/devices/`; the uploaded PNGs were removed),
@@ -189,7 +189,7 @@ as needed, keeping the intent of the reference.
   image `assets/og-image.jpg` (the earlier hero, with the signature, as a 1200×630
   card; not yet redone for design-2).
 - Cache tags: every style sheet and script is loaded with one site-wide tag
-  (`?v=r56`); bump it on every release.
+  (`?v=r57`); bump it on every release.
 - "Ask Me Agent case study": `case-studies/ask-me-agent/index.html` (design-3),
   built from the approved mockup without "How it knows you" and "Compare":
   Overview (three empty phones on the hero band, "Ask Me Agent.", "A smart
