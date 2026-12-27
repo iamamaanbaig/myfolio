@@ -114,6 +114,20 @@
     document.documentElement.classList.toggle('at-hero', scrollY < 8); // the header stays clear over the hero
   };
   addEventListener('scroll', track, { passive: true }); track();
+  // "Selected work" belongs to the device peeking up under the hero (wide windows): centred on it, 28px above its top,
+  // whether it is a phone in the middle third or a laptop across the right two. Layout boxes, so the device's rise-in
+  // and hover lift don't move the label
+  const down = document.querySelector('.s-home .down'), peek = document.querySelector('#work > .s-work:first-child .device');
+  const placeDown = () => {
+    if (!down || !peek) return;
+    if (!desktop()) { down.style.left = down.style.bottom = ''; return; }
+    const home = down.offsetParent.getBoundingClientRect(), box = peek.offsetParent.getBoundingClientRect();
+    const top = box.top + peek.offsetTop, mid = box.left + peek.offsetLeft + peek.offsetWidth / 2;
+    down.style.left = (mid - home.left) + 'px';
+    down.style.bottom = (home.bottom - top + 28) + 'px';
+  };
+  placeDown(); addEventListener('load', placeDown); addEventListener('resize', placeDown);
+  if (document.fonts) document.fonts.ready.then(placeDown);
   // a resized window keeps the section it was on
   let rz;
   addEventListener('resize', () => { clearTimeout(rz); rz = setTimeout(() => { if (desktop() && !animating) scrollTo(0, top(current())); }, 150); });

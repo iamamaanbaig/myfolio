@@ -8,12 +8,6 @@
   if (!document.querySelector('.site-head .nav-work')) return;
   const base = new URL('.', document.currentScript.src).href; // the site's root: this script sits there
   const cases = [
-    { id: 'ask-me-agent', page: null, title: 'Ask Me Agent',
-      desc: 'AI that personalizes its answers to your family’s nutrition goals.',
-      img: 'assets/ask-me-agent/menu.webp', w: 473, h: 932, tall: true },
-    { id: 'business-reporting-agent', page: null, title: 'Business Reporting Agent',
-      desc: 'An agent that analyses your business data to tell you how your business is performing.',
-      img: 'assets/business-reporting-agent/menu.webp', w: 473, h: 932, tall: true },
     { id: 'gifa', page: 'case-studies/global-incentive-fee-awards/', title: 'Saved millions of dollars in taxes',
       desc: 'By improving stakeholder visibility and coordination across a complex, multi&#8209;stakeholder process.',
       img: 'GIFAcasestudyimages/GIFAherocenter.webp', w: 1733, h: 1092 },
@@ -23,6 +17,12 @@
     { id: 'creating-automation', page: 'case-studies/creating-automation/', title: 'Reduced support calls',
       desc: 'By making it easy to create a new automation.',
       img: 'Creatingautomationcasestudyimages/Group%201321317990.webp', w: 1793, h: 1152 },
+    { id: 'ask-me-agent', page: null, title: 'Ask Me Agent',
+      desc: 'AI that personalizes its answers to your family’s nutrition goals.',
+      img: 'assets/ask-me-agent/menu.webp', w: 473, h: 932, tall: true },
+    { id: 'business-reporting-agent', page: null, title: 'Business Reporting Agent',
+      desc: 'An agent that analyses your business data to tell you how your business is performing.',
+      img: 'assets/business-reporting-agent/menu.webp', w: 473, h: 932, tall: true },
     { id: 'stamp', page: null, title: 'Reduced the compliance review effort with AI',
       desc: 'By designing an AI feature that does all the review work and suggests a final action.',
       img: 'Stampcasestudyimages/Hero%20Image%20Left.webp', w: 1575, h: 988 },
