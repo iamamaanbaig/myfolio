@@ -7,16 +7,16 @@
   const onHome = !!document.querySelector('.snaps');
   const path = location.pathname;
   const cases = [
-    { id: 'ask-me-agent', slug: null, img: 'assets/ask-me-agent/menu.webp', tall: true, title: 'Ask Me Agent',
-      desc: 'AI that personalizes its answers to your family’s nutrition goals.' },
-    { id: 'business-reporting-agent', slug: null, img: 'assets/business-reporting-agent/menu.webp', tall: true, title: 'Business Reporting Agent',
-      desc: 'An agent that analyses your business data to tell you how your business is performing.' },
     { id: 'gifa', slug: 'global-incentive-fee-awards', img: 'GIFAcasestudyimages/GIFAherocenter.webp', title: 'Saved millions of dollars in taxes',
       desc: 'By improving stakeholder visibility and coordination across a complex, multi&#8209;stakeholder process.' },
     { id: 'fee-management', slug: 'fee-management', img: 'Feemanagementcasestudyimages/Heroleft.webp', title: 'Cut fee management effort by 40 minutes',
       desc: 'By reducing the fee templates a single classroom needed from an average of 9&nbsp;to&nbsp;1.' },
     { id: 'creating-automation', slug: 'creating-automation', img: 'Creatingautomationcasestudyimages/Group%201321317990.webp', title: 'Reduced support calls',
       desc: 'By making it easy to create a new automation.' },
+    { id: 'ask-me-agent', slug: null, img: 'assets/ask-me-agent/menu.webp', tall: true, title: 'Ask Me Agent',
+      desc: 'AI that personalizes its answers to your family’s nutrition goals.' },
+    { id: 'business-reporting-agent', slug: null, img: 'assets/business-reporting-agent/menu.webp', tall: true, title: 'Business Reporting Agent',
+      desc: 'An agent that analyses your business data to tell you how your business is performing.' },
     { id: 'stamp', slug: null, img: 'Stampcasestudyimages/Hero%20Image%20Left.webp', title: 'Reduced the compliance review effort with AI',
       desc: 'By designing an AI feature that does the review work and suggests a final action.' },
   ];

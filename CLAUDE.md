@@ -25,16 +25,17 @@ as needed, keeping the intent of the reference.
 
 ## Pages
 - Home page: `index.html`, Home, Work and Contact on one page: the hero
-  (`#home`), one section per case study (`#work`: Ask Me Agent, Business
-  Reporting Agent, GIFA, Fee management, Creating Automation, then Stamp; the
-  agents and Stamp have no case-study page yet) and the contact page as the
+  (`#home`), one section per case study (`#work`: the finished ones first,
+  GIFA, Fee management, Creating Automation, then the ones to come, Ask Me
+  Agent, Business Reporting Agent, Stamp; the agents and Stamp have no
+  case-study page yet) and the contact page as the
   last section (`#contact`). Its styles are in `home.css`, on top of
   `styles.css`, the shared `case-studies/case-study.css` and
   `contact/contact.css`; its script is `home.js` (the form uses
   `contact/contact.js`).
   Wide windows: one scroll (wheel flick, arrow keys, Page Up/Down, Home/End)
   glides to the next section (the case studies' 850ms glide). The hero takes
-  the window's top 70%, the first case study's phone peeking up below it; each case study fills the window under the header, down to the "Next
+  the window's top 70%, the first case study's device (GIFA's laptop) peeking up below it; each case study fills the window under the header, down to the "Next
   case study" bar (no peek): one bar for all the case studies, fixed at the
   window's foot while one is in view, leading to the next section (Stamp's to
   Contact); wide windows only. Contact fills the window. Phones scroll freely.
@@ -46,18 +47,18 @@ as needed, keeping the intent of the reference.
   Product" ends on the frame's middle line; under it "I make complicated software feel obvious." in grey
   sentence case (`.tagline`, one line on wide windows), then the focus areas as labels
   (`.focus`: outlined pills, "AI & Agentic Experiences", "Cloud Networking",
-  "Cybersecurity", in `--text-body`; they wrap on phones); "↓ Selected work" centred just above the peeking phone (28px
+  "Cybersecurity", in `--text-body`; they wrap on phones); "↓ Selected work" centred on the peeking device (home.js places it), 28px
   above its top, wide windows; it fades out once
   the case study is in view). Wide windows: the
   hero takes the window's top 70% (`--peek: 30vh`), so the first case study's
-  own phone (Ask Me Agent) peeks up below it: one continuous phone, not a copy.
-  While the hero is in view (`.at-hero`) only that phone shows; the section's
+  own device (GIFA's laptop) peeks up below it: one continuous device, not a copy.
+  While the hero is in view (`.at-hero`) only that device shows; the section's
   copy, close-ups and prototype control fade in as the page moves on, and its
   top rule is hidden. No mesh gradient anywhere (design-3): the hero, the
   case studies and Contact all sit on the header's own ground, `--bg`
   #121315 (`--panel` is set to it). Phones: no peek; the
   hero ends with "Selected work". On load the title, focus line
-  and label rise in, the peeking phone rises last.
+  and label rise in, the peeking device rises last.
   Case-study sections: one system for all six, on the plain `--panel` (the glow
   belongs to the hero alone), on the frame's thirds (the background's grid
   lines). In the first third the copy, the same in every section: the headline
@@ -188,7 +189,7 @@ as needed, keeping the intent of the reference.
   image `assets/og-image.jpg` (the earlier hero, with the signature, as a 1200×630
   card; not yet redone for design-2).
 - Cache tags: every style sheet and script is loaded with one site-wide tag
-  (`?v=r55`); bump it on every release.
+  (`?v=r56`); bump it on every release.
 - "Ask Me Agent case study": `case-studies/ask-me-agent/index.html` (design-3),
   built from the approved mockup without "How it knows you" and "Compare":
   Overview (three empty phones on the hero band, "Ask Me Agent.", "A smart
