@@ -57,7 +57,7 @@
 .s-work p .term { pointer-events: auto; }
 .cs-eyebrow { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; margin-bottom: clamp(14px, calc(var(--u) * 1.4), 22px);
   font-size: var(--t-label); font-weight: 600; line-height: 1.2; letter-spacing: .1em; text-transform: uppercase; color: var(--text-2); }
-.cs-soon { padding: 5px 10px 4px; border: 1px solid #2E3034; border-radius: 999px; font-size: 11px; letter-spacing: .1em; color: var(--text-body); }
+.cs-soon { padding: 6px 11px 5px; border-radius: 999px; background: var(--text); /* the site's white */ font-size: 11px; font-weight: 600; letter-spacing: .1em; color: var(--bg); }
 .cs-desc { max-width: 40ch; font-size: var(--t-lead); line-height: 1.42; color: var(--text-body); text-wrap: pretty; }
 
 /* the Next bar (wide windows): one for all the case studies, fixed at the foot of the window while one is in view
